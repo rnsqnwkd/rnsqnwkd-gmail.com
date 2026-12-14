@@ -1,0 +1,13 @@
+# 실행 파일 및 PyInstaller 임시 폴더 제외
+*.exe
+*.spec
+build/
+dist/
+__pycache__/
+
+# 테스트용·결과 엑셀 및 PCF 파일 제외 (실무 데이터 유출 방지)
+*.xlsx
+*.xls
+*.csv
+*.pcf
+test_samples/
